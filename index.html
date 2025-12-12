@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="mediaqueries.css" />
+</head>
+<body>
+
+  <!-- DESKTOP NAV -->
+  <nav id="desktop-nav">
+    <div class="logo">Amarachi Ngozi Somawine</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HAMBURGER NAV -->
+  <nav id="hamburger-nav">
+    <div class="logo">Amarachi Ngozi Somawine</div>
+    <div class="hamburger-menu">
+      <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="menu-links">
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PROFILE SECTION -->
+  <section id="profile">
+    <div class="section-inner">
+      <div class="section__pic-container">
+        <img src="./assets/WhatsApp_Image_2025-12-11_at_10.00.18_AM-removebg-preview.png" alt="Profile picture" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hello, I'm</p>
+        <h1 class="title">Amarachi Ngozi Somawine</h1>
+        <p class="section__text__p2">Data Analyst</p>
+        <div class="btn-container">
+          <a
+            class="btn btn-color-2"
+            href="https://drive.google.com/file/d/1JCR8dE3BBg7Q7bxZrriu9WUirStyDj5e/view?usp=drivesdk"
+            target="_blank"
+          >
+            Download CV
+          </a>
+        </div>
+        <div id="socials-container">
+          <img src="./assets/linkedin.png" alt="LinkedIn" class="icon" onclick="location.href='https://linkedin.com/'" />
+          <img src="./assets/github.png" alt="Github" class="icon" onclick="location.href='https://github.com/'" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <div class="section-inner">
+      <p class="section__text__p1">Get To Know More</p>
+      <h1 class="title">About Me</h1>
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img src="./assets/WhatsApp Image 2025-12-11 at 10.00.18 AM.jpeg" alt="Profile picture" class="about-pic" />
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img src="./assets/experience.png" alt="Experience icon" class="icon" />
+              <h3>Experience</h3>
+              <p>5+ years <br />Data Analyst</p>
+            </div>
+            <div class="details-container">
+              <img src="./assets/education.png" alt="Education icon" class="icon" />
+              <h3>Education</h3>
+              <p>B.Sc. Bachelors Degree<br />M.Sc. Masters Degree</p>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>
+              Hello, my name is Amarachi Ngozi Somawine, and I am a Data Analyst with a focus on delivering measurable business impact.
+My background is rooted in Finance and Operations, where I spent ten years standardizing reporting processes and cutting down data retrieval time by over 40%. This experience taught me that data is only valuable when it directly informs decisions.
+My top skills are data analysis, critical thinking, and clear communication
+technical thinking with strategic awareness, I don’t just work with data or systems; I focus on aligning them with business goals to drive efficiency and smarter decision-making.
+
+My work helps employers make faster, more informed choices, improve operational flow, and reduce risks ultimately making their jobs easier and their processes stronger.
+
+Right now, I’m looking for opportunities to contribute these skills on a data, analysis, or operations focused team, so I’d appreciate a referral or conversation with hiring managers or teams working in these areas.
+
+Thank you for your time, I’m excited about the value I can bring and look forward to the opportunity to contribute meaningfully.
+            </p>
+          </div>
+        </div>
+      </div>
+      <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'" />
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience">
+    <div class="section-inner">
+      <p class="section__text__p1">Explore My</p>
+      <h1 class="title">Experience</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="experience-sub-title">Education & Training</h2>
+            <div class="article-container">
+              <article>
+                <img src="./assets/education.png" alt="Education icon" class="icon" />
+                <div>
+                  <h3>B.Sc. Economics</h3>
+                  <p>Completed</p>
+                </div>
+              </article>
+              <article>
+                <img src="./assets/education.png" alt="Training icon" class="icon" />
+                <div>
+                  <h3>Data Analysis (ALX)</h3>
+                  <p>Currently Studying</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="details-container">
+            <h2 class="experience-sub-title">Courses in Data Analysis</h2>
+            <div class="article-container">
+              <article><img src="./assets/checkmark.png" alt="course icon" class="icon" /><div><h3>Excel for Data Analysis</h3></div></article>
+              <article><img src="./assets/checkmark.png" alt="course icon" class="icon" /><div><h3>SQL & Databases</h3></div></article>
+              <article><img src="./assets/checkmark.png" alt="course icon" class="icon" /><div><h3>Python for Data Analysis</h3></div></article>
+              <article><img src="./assets/checkmark.png" alt="course icon" class="icon" /><div><h3>Data Visualization (Power BI / Tableau)</h3></div></article>
+              <article><img src="./assets/checkmark.png" alt="course icon" class="icon" /><div><h3>Statistics & Business Intelligence</h3></div></article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects">
+    <div class="section-inner">
+      <p class="section__text__p1">Browse My Recent</p>
+      <h1 class="title">Projects</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container"><img src="./assets/financial-dashboard.jpg" alt="Financial Dashboard" class="project-img" /></div>
+            <h2 class="experience-sub-title project-title">Financial Dashboard</h2>
+            <p class="project-description">Built an interactive financial dashboard using Excel and Power BI.</p>
+            <div class="btn-container">
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">Github</button>
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://example.com/live-dashboard'">Live Demo</button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container"><img src="./assets/investment.jpg" alt="Investment Analysis" class="project-img" /></div>
+            <h2 class="experience-sub-title project-title">Investment Analysis</h2>
+            <p class="project-description">Analyzed historical stock market data with Python and SQL.</p>
+            <div class="btn-container">
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">Github</button>
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://example.com/investment-analysis'">Live Demo</button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container"><img src="./assets/name.jpg" alt="Budget Forecast Model" class="project-img" /></div>
+            <h2 class="experience-sub-title project-title">Budget Forecast Model</h2>
+            <p class="project-description">Developed a predictive budget model using Excel and Python.</p>
+            <div class="btn-container">
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/'">Github</button>
+              <button class="btn btn-color-2 project-btn" onclick="location.href='https://example.com/budget-forecast'">Live Demo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="section-inner">
+      <p class="section__text__p1">Get in Touch</p>
+      <h1 class="title">Contact Me</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
+          <p><a href="mailto:examplemail@gmail.com">Example@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
+          <p><a href="https://www.linkedin.com">LinkedIn</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <p>Copyright &#169; 2026 Amarachi Ngozi. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
